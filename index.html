@@ -1,65 +1,186 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RS Tech Solutions Nagpur | Laptop & Computer Repair Services</title>
+    <title>RS Tech Solutions Nagpur | Laptop & Desktop Repair Experts</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f6f9; color: #333; }
-        header { background-color: #0d6efd; color: white; padding: 20px; text-align: center; }
-        nav { background-color: #0b5ed7; padding: 10px; text-align: center; }
-        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
-        .container { padding: 30px; max-width: 900px; margin: auto; background: white; margin-top: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-        .service-box { background: #eef2f7; padding: 15px; margin: 10px 0; border-left: 5px solid #0d6efd; border-radius: 4px; }
-        .review-box { background: #fff8e7; padding: 15px; margin: 10px 0; border-left: 5px solid #ffc107; border-radius: 4px; }
-        footer { text-align: center; padding: 15px; background: #333; color: white; margin-top: 30px; }
-        .btn { display: inline-block; padding: 10px 20px; background: #28a745; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        :root { --primary-color: #0d6efd; --dark-color: #1a252f; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+        .hero-section { background: linear-gradient(135deg, #0d6efd 0%, #003b95 100%); color: white; padding: 70px 0 50px 0; }
+        .card-custom { border: none; border-radius: 12px; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-custom:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.12); }
+        .icon-box { font-size: 2.5rem; color: #0d6efd; margin-bottom: 15px; }
+        .star-rating { color: #ffc107; }
+        .footer { background: #1a252f; color: #adb5bd; padding: 30px 0; }
     </style>
 </head>
 <body>
 
-<header>
-    <h1>RS Tech Solutions Nagpur</h1>
-    <p>Computer, Laptop & Desktop Repairing & IT Services</p>
-</header>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#"><i class="fa-solid fa-laptop-code me-2"></i>RS Tech Solutions</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quote">Get Quote</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-<nav>
-    <a href="#services">Services</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#contact">Contact Us</a>
-</nav>
+    <!-- Hero Section -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Fast & Reliable Computer Repair in Nagpur</h1>
+            <p class="lead mb-4">Professional Laptop, Desktop & IT Support Services with Express Diagnosis.</p>
+            <a href="#quote" class="btn btn-warning btn-lg fw-bold me-2 mb-2"><i class="fa-solid fa-calculator me-2"></i>Get Free Estimate</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg fw-bold mb-2"><i class="fa-solid fa-location-dot me-2"></i>Visit Shop</a>
+        </div>
+    </header>
 
-<div class="container" id="services">
-    <h2>Humari Services</h2>
-    <div class="service-box">
-        <h3>Laptop & Desktop Repairing</h3>
-        <p>Fast diagnosis, screen replacement, motherboard repair, aur software installation.</p>
-    </div>
-    <div class="service-box">
-        <h3>IT Support & Networking</h3>
-        <p>Professional IT maintenance, hardware troubleshooting, aur system upgrades.</p>
-    </div>
-</div>
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Our Core Services</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-custom p-4 text-center h-100 shadow-sm">
+                        <div class="icon-box"><i class="fa-solid fa-laptop"></i></div>
+                        <h4 class="fw-bold">Laptop Repairing</h4>
+                        <p class="text-muted">Screen replacement, motherboard chip-level repair, battery replacement, and hinge fixing.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-custom p-4 text-center h-100 shadow-sm">
+                        <div class="icon-box"><i class="fa-solid fa-desktop"></i></div>
+                        <h4 class="fw-bold">Desktop & Custom PC</h4>
+                        <p class="text-muted">Custom gaming/workstation PC building, power supply repair, and hardware upgrades (SSD/RAM).</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-custom p-4 text-center h-100 shadow-sm">
+                        <div class="icon-box"><i class="fa-solid fa-network-wired"></i></div>
+                        <h4 class="fw-bold">IT Support & Software</h4>
+                        <p class="text-muted">OS formatting (Windows/Mac), virus & malware removal, data recovery, and network setup.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<div class="container" id="reviews">
-    <h2>Customer Reviews ⭐⭐⭐⭐⭐</h2>
-    <div class="review-box">
-        <p><strong>Shalini Fadanvis:</strong> "Excellent laptop and desktop repair service. Fast diagnosis, reasonable charges, and professional..."</p>
-    </div>
-    <div class="review-box">
-        <p><strong>Ankita Yadav:</strong> "Excellent IT service. Quick response, professional work, and good technical knowledge..."</p>
-    </div>
-</div>
+    <!-- Get Instant Quote Form -->
+    <section id="quote" class="py-5 bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card p-4 shadow-sm border-0">
+                        <h3 class="fw-bold text-center mb-3">Get Repair Cost Estimate</h3>
+                        <p class="text-center text-muted mb-4">Select your issue and get instant estimate on WhatsApp!</p>
+                        <form id="whatsappForm">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Device Type</label>
+                                <select class="form-select" id="deviceType" required>
+                                    <option value="Laptop">Laptop</option>
+                                    <option value="Desktop PC">Desktop PC</option>
+                                    <option value="Other IT Device">Other IT Service</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Issue / Problem</label>
+                                <input type="text" class="form-control" id="issueText" placeholder="e.g. Display broken, Not turning ON, Slow performance" required>
+                            </div>
+                            <button type="button" onclick="sendToWhatsApp()" class="btn btn-success btn-lg w-100 fw-bold"><i class="fa-brands fa-whatsapp me-2"></i>Send Request on WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<div class="container" id="contact">
-    <h2>Contact & Address</h2>
-    <p><strong>Address:</strong> Plot no 29, Radhakrishnan Nagar, Wathoda Nagpur, Nagpur, Maharashtra 440034</p>
-    <a href="https://maps.google.com" class="btn">Google Maps par Directions Dekhein</a>
-</div>
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2">What Our Customers Say</h2>
+            <p class="text-center text-muted mb-5">Rated 5 Stars on Google Business Profile</p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card p-4 card-custom shadow-sm h-100">
+                        <div class="star-rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-muted">"Excellent laptop and desktop repair service. Fast diagnosis, reasonable charges, and professional work."</p>
+                        <h6 class="fw-bold mb-0">- Shalini Fadanvis</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 card-custom shadow-sm h-100">
+                        <div class="star-rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-muted">"Excellent IT service. Quick response, professional work, and good technical knowledge. Highly recommended!"</p>
+                        <h6 class="fw-bold mb-0">- Ankita Yadav</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 card-custom shadow-sm h-100">
+                        <div class="star-rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-muted">"Fast, reliable, and trustworthy. My system was repaired within the promised time."</p>
+                        <h6 class="fw-bold mb-0">- Shantanu Deshkar</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<footer>
-    <p>&copy; 2026 RS Tech Solutions Nagpur. All Rights Reserved.</p>
-</footer>
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <h3 class="fw-bold mb-3">Visit RS Tech Solutions</h3>
+                    <p><i class="fa-solid fa-location-dot text-primary me-2"></i><strong>Address:</strong> Plot no 29, Radhakrishnan Nagar, Wathoda Nagpur, Nagpur, Maharashtra 440034</p>
+                    <p><i class="fa-solid fa-clock text-primary me-2"></i><strong>Hours:</strong> Open Daily (Morning 10 AM to Evening 8 PM)</p>
+                    <p><i class="fa-solid fa-circle-check text-success me-2"></i>Walk-ins & Home Repairs Available</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="ratio ratio-16x9 rounded shadow-sm overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.272379391308!2d79.1300!3d21.1400!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDA4JzI0LjAiTiA3OcKwMDcnNDggMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 RS Tech Solutions Nagpur. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script for WhatsApp Lead Integration -->
+    <script>
+        function sendToWhatsApp() {
+            var device = document.getElementById('deviceType').value;
+            var issue = document.getElementById('issueText').value;
+            
+            if(issue.trim() === "") {
+                alert("Kripya issue detail likhein.");
+                return;
+            }
+
+            var text = "Hello RS Tech Solutions, I need repair quote for:\n- Device: " + device + "\n- Issue: " + issue;
+            var encodedText = encodeURIComponent(text);
+            
+            // Yahan apna WhatsApp Phone Number dalein
+            var whatsappURL = "https://wa.me/910000000000?text=" + encodedText; 
+            window.open(whatsappURL, '_blank');
+        }
+    </script>
 </body>
 </html>
